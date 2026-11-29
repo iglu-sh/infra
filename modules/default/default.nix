@@ -57,7 +57,7 @@ in
     services = {
       openssh = {
         enable = true;
-        openFirewall = true;
+        openFirewall = false;
         startWhenNeeded = true;
         settings = {
           PasswordAuthentication = false;
