@@ -9,10 +9,7 @@
   infra = {
     services = {
       publicDomain = "iglu.sh";
-      iglu-cache = {
-        enable = true;
-        public_key = "Z6AmDHNNlfVqV3IUDmhAKQL5wF7cADPROuLYUam+5Nk=";
-      };
+      iglu-cache.enable = true;
     };
   };
 

@@ -143,16 +143,16 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1795180878,
-        "narHash": "sha256-5q5BLJn5JLeVREW/SAndli0diK7z8IkjkD95IcdbGvw=",
+        "lastModified": 1795805549,
+        "narHash": "sha256-tCjBNY+dLFLVk+Ka+6trJ8EJrwn+8sIsF+96cwVnmb4=",
         "owner": "iglu-sh",
         "repo": "iglu",
-        "rev": "96bd1b9dba3cfcd16ff3341ae17c40c6731115da",
+        "rev": "aa89079c7da33944f7e9d1cf135c4e9022b1ff37",
         "type": "github"
       },
       "original": {
         "owner": "iglu-sh",
-        "ref": "chore-move-nixos-options",
+        "ref": "v0.1.0",
         "repo": "iglu",
         "type": "github"
       }

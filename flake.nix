@@ -6,7 +6,7 @@
     utils.url = "github:gytis-ivaskevicius/flake-utils-plus";
     disko.url = "github:nix-community/disko";
     sops.url = "github:Mic92/sops-nix";
-    iglu.url = "github:iglu-sh/iglu/chore-move-nixos-options";
+    iglu.url = "github:iglu-sh/iglu/v0.1.0";
   };
 
   outputs =

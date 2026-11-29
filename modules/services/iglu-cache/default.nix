@@ -62,11 +62,6 @@ in
             generated = true;
             tenant = "default";
           };
-          public_keys."default" = {
-            key = cfg.public_key;
-            linked_api_key = "default";
-            name = "default";
-          };
           keypairs."default" = {
             generated = true;
             signing_key = "default";
