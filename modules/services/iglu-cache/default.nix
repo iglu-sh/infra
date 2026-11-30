@@ -52,7 +52,7 @@ in
           tenants."default" = {
             name = "default";
             preferred_compression_method = "zstd";
-            priority = 1;
+            priority = 41;
             ttl = "5w";
             signing_method = "server";
             github_username = "iglu-sh";
